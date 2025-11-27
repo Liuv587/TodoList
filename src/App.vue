@@ -2,7 +2,6 @@
   <div id="app" :class="{ unfocused: ignoreMouse }">
     <div class="mask"></div>
     <div class="drag-nav">
-      <b>{{ appName }}</b>
       <i>Powered by liuhanbin</i>
     </div>
     <div class="nav">
@@ -67,7 +66,7 @@ export default {
   flex-direction: column;
   width: 100%;
   height: 100%;
-  background-color: rgba($color: #000000, $alpha: 0.6);
+  background-color: rgba($color: #000000, $alpha: 0.5);
   border-radius: 5px;
   .mask {
     display: none;
@@ -80,7 +79,7 @@ export default {
     -webkit-app-region: drag;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
     width: 100%;
     height: 20px;
     padding: 0 20px;
@@ -132,7 +131,7 @@ export default {
   }
 }
 #app.unfocused {
-  opacity: 0.8;
+  opacity: 0.7;
   .mask {
     display: block;
   }

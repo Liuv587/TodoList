@@ -46,11 +46,7 @@ const DB = {
           todo_datetime: getNowDateTime(),
           content: "“长按”Todo，可进行拖动排序",
         },
-        {
-          todo_date: getNowDate(),
-          todo_datetime: getNowDateTime(),
-          content: "【重要】给项目点一个star",
-        },
+
       ],
       doneList: [
         {

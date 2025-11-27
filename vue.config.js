@@ -4,8 +4,8 @@ module.exports = {
   pluginOptions: {
     electronBuilder: {
       builderOptions: {
-        appId: "xhznl-todo-list",
-        productName: "xhznl-todo-list",
+        appId: "",
+        productName: "",
         copyright: "Copyright © 2020 xhznl",
         directories: {
           buildResources: "./public",
@@ -26,7 +26,7 @@ module.exports = {
         nsis: {
           oneClick: false,
           allowToChangeInstallationDirectory: true,
-          shortcutName: "xhznl-todo-list",
+          shortcutName: "",
         },
         dmg: {
           contents: [

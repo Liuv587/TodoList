@@ -7,7 +7,7 @@ const isDevelopment = process.env.NODE_ENV !== "production";
 
 import { initExtra, createTray, createAppMenu } from "@/utils/backgroundExtra";
 
-import { autoUpdater } from "electron-updater";
+// import { autoUpdater } from "electron-updater";
 
 import windowStateKeeper from "electron-window-state";
 
@@ -82,7 +82,7 @@ async function createWindow() {
     createProtocol("app");
     // Load the index.html when not in development
     win.loadURL("app://./index.html");
-    autoUpdater.checkForUpdatesAndNotify();
+    // autoUpdater.checkForUpdatesAndNotify();
   }
 
   // win.once("ready-to-show", () => {
