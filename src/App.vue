@@ -3,7 +3,7 @@
     <div class="mask"></div>
     <div class="drag-nav">
       <b>{{ appName }}</b>
-      <i>Powered by 小黑</i>
+      <i>Powered by liuhanbin</i>
     </div>
     <div class="nav">
       <div class="link">
